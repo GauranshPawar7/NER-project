@@ -1,0 +1,8 @@
+pandas
+numpy
+spacy>=3.7,<4
+scikit-learn
+matplotlib
+seaborn
+streamlit
+joblib
